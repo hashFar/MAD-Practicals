@@ -1,0 +1,17 @@
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.madpracticals'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.example.madpracticals'
+        minSdk 23
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+}
